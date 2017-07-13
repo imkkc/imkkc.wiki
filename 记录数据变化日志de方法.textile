@@ -33,15 +33,6 @@ class AppServiceProvider extends ServiceProvider{
     }
 
 
-    /**
-     * 注册服务提供者.
-     *
-     * @return void
-     */
-    public function register()
-    {
-        //
-    }
 }
 
 原文地址最下边  http://laravelacademy.org/post/6184.html
