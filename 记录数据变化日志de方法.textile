@@ -36,4 +36,6 @@ class AppServiceProvider extends ServiceProvider{
 }
 
 原文地址最下边  http://laravelacademy.org/post/6184.html
-
+注意：
+使用闭包函数提醒：在匿名函数中使用局部变量，要引用一个php的关键字use
+关于php闭包函数介绍 http://www.cnblogs.com/starlion/p/3894578.html
