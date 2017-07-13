@@ -8,9 +8,9 @@ function里这样写
 
 Log::useFiles(storage_path().'/logs/'.date('Y-m-d').'_debug.log','debug');  //自定义的路径与名称
 
-Log::debug('日志的标题信息',array('id'=>1234,'name'=>'xiaohua','email'=>'123@qq.com')); //日志内容
+Log::debug('日志的标题信息',array('id'=>1234,'name'=>'xiaohua','email'=>'123@qq.com'));
 
-会看到这样的效果
+在storage/logs/会看到这样的效果
 
 storage/logs/2017-07-13_debug.log //自定义文件日志
 
